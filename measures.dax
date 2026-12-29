@@ -1,0 +1,32 @@
+-- Sales Performance Dashboard: DAX Measures
+-- Table: sales
+-- Related lookup table: products
+-- Date table: Calendar
+
+Total Sales =
+SUMX(
+    sales,
+    sales[Quantity] * RELATED(products[UnitPrice])
+)
+
+Total Profit =
+SUMX(
+    sales,
+    sales[Quantity] *
+    (RELATED(products[UnitPrice]) - RELATED(products[UnitCost]))
+)
+
+Profit Margin % =
+DIVIDE([Total Profit], [Total Sales], 0)
+
+Total Orders =
+DISTINCTCOUNT(sales[OrderID])
+
+Sales LY =
+CALCULATE(
+    [Total Sales],
+    SAMEPERIODLASTYEAR('Calendar'[Date])
+)
+
+YoY Growth % =
+DIVIDE([Total Sales] - [Sales LY], [Sales LY], 0)
