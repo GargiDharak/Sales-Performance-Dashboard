@@ -1,0 +1,9 @@
+ProductID,Product,Category,UnitPrice,UnitCost
+P01,Laptop,Electronics,52000,44000
+P02,Phone,Electronics,18000,14500
+P03,Headphones,Electronics,2500,1600
+P04,Office Chair,Furniture,7500,5200
+P05,Desk,Furniture,11000,8100
+P06,Notebook Pack,Stationery,300,180
+P07,Pen Set,Stationery,200,110
+P08,Printer,Electronics,13000,10500
