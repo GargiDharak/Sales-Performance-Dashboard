@@ -1,0 +1,32 @@
+# Business Insights – Sales Performance Dashboard
+
+## 1. Regional Profitability
+- The West region contributes the highest profit.
+- South and North follow in profit contribution.
+- East records the lowest profit contribution.
+
+## 2. Product Performance
+- Laptops are the highest profit-generating product.
+- Phones and other products contribute to overall profitability.
+- Product-level analysis helps identify key profit drivers.
+
+## 3. Overall Profitability
+- Total Sales: 66,508,300
+- Total Profit: 13,006,430
+- Profit Margin: 19.56%
+
+The business retains approximately 19.56% of its sales value as profit.
+
+## 4. Monthly Sales Trends
+The monthly sales trend visual helps identify fluctuations and changes in sales performance over time.
+
+## 5. Interactive Analysis
+The dashboard provides interactive filters for:
+- Region
+- Year
+- Category
+
+These filters allow users to explore business performance across different segments.
+
+## Conclusion
+The analysis provides a consolidated view of sales and profitability, helping identify high-performing regions and products while supporting data-driven business decisions.
